@@ -1,5 +1,6 @@
 [package]
 name = "issun-server"
+readme = "../../README.md"
 description = "issun server"
 version.workspace = true
 edition.workspace = true
