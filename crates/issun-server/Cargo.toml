@@ -1,6 +1,7 @@
 [package]
 name = "issun-server"
 readme = "../../README.md"
+keywords = ["game", "game-engine", "server", "multiplayer"]
 description = "issun server"
 version.workspace = true
 edition.workspace = true
